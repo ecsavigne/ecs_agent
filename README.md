@@ -7,3 +7,6 @@
 1. Adicionou integração com servidores MCP
 2. Adicionou Client MCP pra interagir com server mcp
 3. Criação de Entidad agentMcp via NewAgentMcp, permitiendo carregar configuração llm versão 1 ou diretamente llms.Model de langChain
+4. Keys
+   1. llama: af53b6f82a4c43f8bd94b1496f6054d2.ZzewiuLev-tuPbbNctKvbwTQ
+   2. deekseek: sk-ec15c068b68f4bef9d9f18f476a6c492
